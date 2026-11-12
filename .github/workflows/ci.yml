@@ -1,14 +1,7 @@
 name: CI
 
+# Projeto encerrado (11/2026): o CI não roda mais sozinho, em push, PR ou agenda. Só à mão, pela aba Actions.
 on:
-  pull_request:
-  push:
-    branches: [main]
-  # O agregado de pesquisas é o do dia em que o site é construído: um deploy logo depois da meia-noite de Brasília o
-  # põe em dia mesmo sem pesquisa nova, e o das 23h05 de 24/10 põe no ar o agregado da noite, congelado às 23h.
-  schedule:
-    - cron: "5 3 * * *"
-    - cron: "5 2 25 10 *"
   workflow_dispatch:
 
 jobs:
